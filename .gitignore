@@ -1,0 +1,11 @@
+# Research notes and source files, not part of the site
+content/
+assets/logo-src.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/

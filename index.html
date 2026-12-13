@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PUMO Technovation · KCT Branch | IT Department: AI, Full Stack, Data & Cloud Careers</title>
+  <meta name="description" content="PUMO Technovation KCT Branch IT Department: GenAI, AIML, Data Science, Full Stack (Python/Java), DevOps & Cyber Security, Data Analytics and Software Testing. Real IT placements up to 10 LPA, guaranteed internship and placement drives." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="stylesheet" href="css/it.css?v=7" />
+  <script type="importmap">
+    { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="pl-core">
+      <div class="pl-ring r1"></div><div class="pl-ring r2"></div><div class="pl-ring r3"></div>
+      <div class="pl-logo"><img src="assets/logo.png" alt="PUMO Technovation" /></div>
+    </div>
+    <div class="pl-text">Booting the AI campus <span id="pl-count">0</span>%</div>
+  </div>
+
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav-logo"><img src="assets/logo.png" alt="PUMO Technovation" /></a>
+    <nav class="nav-links">
+      <a href="#it-results">IT Placements</a>
+      <a href="#courses">Courses</a>
+      <a href="#salary">Salaries</a>
+      <a href="#journey">Roadmap</a>
+      <a href="#about">About PUMO</a>
+      <a href="#finder">Find my track</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary nav-cta">Book free demo</a>
+    <button class="nav-burger" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <canvas id="hero3d" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="dot"></span> KCT Branch · IT Department</div>
+        <h1 class="hero-title">
+          <span class="line"><span>Land your <em class="grad">IT job.</em></span></span>
+          <span class="line"><span>The AI era is hiring.</span></span>
+        </h1>
+        <p class="hero-sub">Train in AI, Full Stack, Data and Cloud at PUMO's KCT campus. Live labs, a guaranteed internship and direct placement drives, with real students now working at CGI, Capgemini and more.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary btn-lg">Book a free demo class</a>
+          <a href="#it-results" class="btn btn-ghost btn-lg">See IT placements →</a>
+        </div>
+        <div class="hero-chips" id="hero-chips"></div>
+      </div>
+      <div class="hero-orbit-labels" id="orbit-labels" aria-hidden="true"></div>
+      <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+    </section>
+
+    <!-- IT RESULTS -->
+    <section id="it-results" class="section it-results">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">01 · IT Department results</span>
+          <h2 class="reveal-title">Real IT offers. <span class="grad">Real students.</span></h2>
+          <p class="sec-lead">Every number below comes from a PUMO student's offer. These are developers, analysts and engineers who started exactly where you are.</p>
+        </div>
+        <div class="pstats" id="it-stats"></div>
+
+        <div class="spotlight" id="spotlight"></div>
+
+        <div class="ring-head">
+          <h3>The IT offer wall</h3>
+          <div class="filters small" id="it-filters"></div>
+        </div>
+        <div class="ring-stage" id="ring-stage"><div class="ring" id="ring"></div></div>
+        <p class="ring-hint">Drag to spin · Tap a poster to zoom</p>
+
+        <div class="bands glass">
+          <div class="bands-head">
+            <div>
+              <h3>Browse offers by salary</h3>
+              <p>Tap a salary range to see every student placed in it.</p>
+            </div>
+            <button class="btn btn-ghost" data-open-all>View all placements</button>
+          </div>
+          <div class="band-row" id="bands"></div>
+        </div>
+        <div class="partners">
+          <span class="partners-label">Our IT students work at</span>
+          <div class="marquee"><div class="marquee-track" id="it-hirers"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANY DEGREE -->
+    <section id="switch" class="section switch">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">02 · Not from CS? No problem.</span>
+          <h2 class="reveal-title">Mech, EEE, ECE, Arts <span class="grad">→ now in IT.</span></h2>
+          <p class="sec-lead">Hover or tap a card to flip it. These students came from non-CS engineering or arts &amp; science backgrounds and still landed IT roles through PUMO.</p>
+        </div>
+        <div class="flip-grid" id="flip-grid"></div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="section courses">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">03 · IT programs at KCT</span>
+          <h2 class="reveal-title">Pick a career. <span class="grad">Not just a course.</span></h2>
+          <p class="sec-lead">Tap any card to see its roadmap, salary ladder, tools, industry scope and real students placed from it.</p>
+        </div>
+        <div class="filters" id="filters"></div>
+        <div class="aiml-banner glass" id="aiml-banner">
+          <div class="aiml-orb"></div>
+          <div>
+            <b>AIML Track</b> · 4 specialisations
+            <span>GenAI &amp; Agentic AI · Data Science · AIML · NextGen AI</span>
+          </div>
+        </div>
+        <div class="course-grid" id="course-grid"></div>
+      </div>
+    </section>
+
+    <!-- TECH SPHERE + WHY IT -->
+    <section id="tech" class="section tech">
+      <div class="container tech-grid">
+        <div class="tech-sphere-wrap">
+          <div class="tech-sphere" id="tech-sphere"></div>
+          <div class="tech-core"><img src="assets/logo.png" alt="" /></div>
+        </div>
+        <div>
+          <div class="sec-head">
+            <span class="sec-tag">04 · Why IT, why now</span>
+            <h2 class="reveal-title">32 technologies. <span class="grad">One career.</span></h2>
+          </div>
+          <div class="why-grid" id="why-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SALARY -->
+    <section id="salary" class="section salary">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">05 · Earning power</span>
+          <h2 class="reveal-title">See where each path <span class="grad">takes your salary.</span></h2>
+          <p class="sec-lead">Pick a course to see how pay grows from your first job to senior level, next to the best offer a PUMO student actually received.</p>
+        </div>
+        <div class="sal glass" id="sal">
+          <div class="sal-list" id="sal-list"></div>
+          <div class="sal-stage" id="sal-stage"></div>
+        </div>
+        <p class="fine">Market ranges are indicative Indian pay in LPA (lakhs per annum) and vary by company, city and skill. They are not a placement guarantee.</p>
+      </div>
+    </section>
+
+    <!-- PERKS -->
+    <section id="perks" class="section perks">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">06 · What you get at KCT</span>
+          <h2 class="reveal-title">Everything you need <span class="grad">to get hired.</span></h2>
+        </div>
+        <div class="perk-grid" id="perk-grid"></div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section journey">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">07 · The PUMO Career Roadmap</span>
+          <h2 class="reveal-title">From day one <span class="grad">to your offer letter.</span></h2>
+        </div>
+        <div class="journey-wrap">
+          <svg class="journey-path" viewBox="0 0 1000 1600" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="jg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fff1c2" /><stop offset=".4" stop-color="#ffcf5c" />
+                <stop offset=".75" stop-color="#f5a91c" /><stop offset="1" stop-color="#e8890c" />
+              </linearGradient>
+            </defs>
+            <path class="jp-bg" d="M500 0 C 150 150, 150 250, 500 400 S 850 650, 500 800 S 150 1050, 500 1200 S 850 1450, 500 1600" />
+            <path class="jp-fg" id="jp-fg" d="M500 0 C 150 150, 150 250, 500 400 S 850 650, 500 800 S 150 1050, 500 1200 S 850 1450, 500 1600" />
+          </svg>
+          <div class="journey-steps" id="journey-steps"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT PUMO -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">08 · The company behind your career</span>
+          <h2 class="reveal-title">One company. <span class="grad">29 hubs.</span> 5 countries.</h2>
+          <p class="sec-lead">Pumo Technovation India Pvt Ltd is India's largest designer, developer and manufacturer of Fracture CON RODs, with its own technical campus built alongside global engineering leaders. We train engineers for what industry needs <em>today</em>.</p>
+        </div>
+        <div class="stats" id="stats"></div>
+        <div class="about-grid">
+          <div class="globe-card glass">
+            <canvas id="globe" aria-label="Map of PUMO hubs"></canvas>
+            <div class="globe-legend">
+              <div><span class="lg home"></span> KCT Branch (you are here)</div>
+              <div><span class="lg hub"></span> PUMO hubs worldwide</div>
+            </div>
+            <div class="globe-tip" id="globe-tip"></div>
+          </div>
+          <div class="about-side">
+            <div class="pillars" id="pillars"></div>
+            <figure class="md-card glass">
+              <div class="md-quote">“</div>
+              <blockquote id="md-quote"></blockquote>
+              <figcaption><b id="md-name"></b><span id="md-role"></span></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="partners">
+          <span class="partners-label">Technical campus collaborated with</span>
+          <div class="marquee"><div class="marquee-track" id="partners"></div></div>
+        </div>
+        <div class="partners">
+          <span class="partners-label">Placements across all PUMO departments</span>
+          <div class="marquee reverse"><div class="marquee-track poster-track" id="core-posters"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINDER -->
+    <section id="finder" class="section finder">
+      <div class="container finder-grid">
+        <div class="sec-head">
+          <span class="sec-tag">09 · 30-second track finder</span>
+          <h2 class="reveal-title">Not sure? <span class="grad">Let's find your fit.</span></h2>
+          <p class="sec-lead">Four quick questions. We'll match you to the IT track that fits your interests, time and goals.</p>
+        </div>
+        <div class="quiz glass" id="quiz">
+          <div class="quiz-progress"><span id="quiz-bar"></span></div>
+          <div class="quiz-body" id="quiz-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="sec-tag">10 · Talk to us</span>
+          <h2 class="reveal-title">Your IT career starts <span class="grad">with one call.</span></h2>
+          <div class="branch-card glass">
+            <div class="bc-pulse"></div>
+            <h3 id="branch-name"></h3>
+            <a class="bc-phone" id="branch-phone"></a>
+            <p>Walk in for a free career-counselling session, a live lab tour and a free demo class.</p>
+          </div>
+          <div class="global-phones" id="global-phones"></div>
+        </div>
+        <form class="enquiry glass" id="enquiry">
+          <h3>Book your free demo class</h3>
+          <label>Your name<input name="name" required autocomplete="name" /></label>
+          <label>Phone number<input name="phone" required inputmode="tel" autocomplete="tel" /></label>
+          <label>Qualification<input name="qual" placeholder="e.g. BE CSE, 2025" /></label>
+          <label>Interested course<select name="course" id="course-select"></select></label>
+          <button class="btn btn-primary btn-lg" type="submit">Send on WhatsApp</button>
+          <p class="fine">Opens WhatsApp with your details filled in. Nothing is stored on this site.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo.png" alt="PUMO Technovation" />
+    <p>© <span id="year"></span> Pumo Technovation India Pvt Ltd · KCT Branch · IT Department</p>
+  </footer>
+
+  <!-- Floating social proof + WhatsApp -->
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <a class="wa-fab" id="wa-fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>
+  </a>
+
+  <!-- All placements popup -->
+  <div class="allp" id="allp" aria-hidden="true">
+    <div class="allp-backdrop" data-allp-close></div>
+    <div class="allp-card" role="dialog" aria-modal="true" aria-labelledby="allp-title">
+      <header class="allp-head">
+        <div>
+          <h3 id="allp-title">Every placed student</h3>
+          <p id="allp-count"></p>
+        </div>
+        <button class="panel-close" data-allp-close aria-label="Close">✕</button>
+      </header>
+      <div class="allp-tools">
+        <input id="allp-search" type="search" placeholder="Search name, company or college" />
+        <div class="filters small" id="allp-dept"></div>
+        <div class="filters small" id="allp-band"></div>
+        <select id="allp-sort"><option value="desc">Salary: high to low</option><option value="asc">Salary: low to high</option><option value="name">Name A-Z</option></select>
+      </div>
+      <div class="allp-grid" id="allp-grid"></div>
+    </div>
+  </div>
+
+  <!-- Poster zoom -->
+  <div class="lightbox" id="lightbox" aria-hidden="true"><img alt="" /><button aria-label="Close">✕</button></div>
+
+  <!-- Course detail panel -->
+  <div class="panel" id="panel" aria-hidden="true">
+    <div class="panel-backdrop" data-close></div>
+    <article class="panel-card" role="dialog" aria-modal="true" aria-labelledby="p-title">
+      <button class="panel-close" data-close aria-label="Close">✕</button>
+      <div class="panel-scroll" id="panel-body"></div>
+    </article>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script type="module" src="js/main.js?v=7"></script>
+</body>
+</html>
